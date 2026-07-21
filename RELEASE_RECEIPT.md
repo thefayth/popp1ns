@@ -6,14 +6,14 @@
 - Tagline: **A bag with no bottom. A world with receipts.**
 - Public URL: [https://popp1ns-endless-project-atlas.indigo-iris-5804.chatgpt.site](https://popp1ns-endless-project-atlas.indigo-iris-5804.chatgpt.site)
 - Host: OpenAI Sites
-- Sites version: **2**
-- Deployed source commit: `ab42bb47502001b01a5c1ea762ac32ad0de16fad`
-- Production deployment completed: `2026-07-21T08:49:08Z`
+- Sites version: **3**
+- Deployed source commit: `b1f1876340f15fd2876838abf5bf6b0f83d415c3`
+- Cinematic production release verified: `2026-07-21`
 - Access: public
 - Existing FaithAI source branch and deployed site: untouched
 - VPS fallback: not activated; Sites succeeded
 
-Public launch is complete. Contest submission is not represented as complete; Faith's final review and any account-bound submit action remain separate.
+Public launch and the OpenAI Build Week submission are complete. Devpost displayed “Project submitted!” and the public project page showed “Submitted to OpenAI Build Week” under the `xlivesstill` account. The durable contest receipt is in `SUBMISSION_RECEIPT.md`.
 
 ## Source snapshot
 
@@ -36,10 +36,11 @@ Projection version: `2026-07-21.v1`. The private graph remains local and gitigno
 |---|---:|---|
 | `atlas-public.json` | 87,676 | `2edfac7d8c4f3a81938ae6686c358541337a6ab297a51ea3875707131e920262` |
 | `public-receipt.json` | 2,105 | `8ccf5a2b56fc4086b9c001097b4194b65975eb625a05ac8d93ccd815e2ff7408` |
-| `og.png` | 991,936 | `5ee592577eb68a66ad662bbda2ff4e675468cf8893facdae6ab343366003b0ce` |
-| Sites deploy archive | 3,317,837 | `b4f3afd82189fe13d917329874f7e7d778abb33d536bc220a0252bdfbc4dcd9e` |
+| `og.png` | 1,332,388 | `421e1fd16f2ecb6e3fa568223825320f28b3b76fb8c3727e24d0871fa8d46062` |
+| `popp1ns-cinematic-v3.tar.gz` | 4,195,104 | `73e29416e7546a11779b5f245a26ac871dfe4253635c8e3743424cd104502d0c` |
+| Corrected 91-second contest video | 17,093,010 | `a4b4f03e994938195b15618e9e2779c327574fb2ae1dc0922e83c518cea9983d` |
 
-The public JSON is 6,929 bytes when gzip-compressed, below the 1 MB acceptance ceiling. The complete deploy archive is 3.17 MiB, below the 45 MB ceiling. Sites recorded the unpacked archive as 9,584,640 bytes with content hash `sha256:0317f9d0c4ebb0adf8dba0239670fb1280fa923f9f4af3a474906de747e43da3`.
+The public JSON is 6,929 bytes when gzip-compressed, below the 1 MB acceptance ceiling. The cinematic deploy archive is 4.00 MiB, below the 45 MB ceiling. Sites recorded the unpacked archive as 10,516,480 bytes with content hash `sha256:10301abaaeba8aafa5af5b03bea79bdcb03f533b50cbaacf2cfe277d1b3886fd`.
 
 ## FaithAI visual provenance
 
@@ -56,7 +57,7 @@ All three GLBs are byte-identical copies from FaithAI preserved tag `cinematic-b
 
 ## Validation receipt
 
-- `npm test`: **12/12 passing**, including privacy rejection, truthful PoP status, server render, all FaithAI assets, featured journeys, and live-site queries.
+- `npm test`: **17/17 passing**, including privacy rejection, truthful PoP status, server render, all FaithAI assets, featured journeys, scene math, and live-site queries.
 - ESLint: passing.
 - TypeScript `--noEmit`: passing.
 - Production dependency audit: **0 known vulnerabilities**.
@@ -64,7 +65,9 @@ All three GLBs are byte-identical copies from FaithAI preserved tag `cinematic-b
 - Browser checks: desktop shell, WebGL canvas, Earth image fallback, stable PoP deep link, guide route, and 390 px mobile layout verified; document width equals viewport width.
 - Reduced-motion emulation: `prefers-reduced-motion: reduce` is detected, WebGL is omitted, and the complete image map remains available.
 - Live probes: `/`, `/data/atlas-public.json`, and `POST /api/guide` returned HTTP 200. Prince of Pricing routed `family-banking > project-prince-of-pricing` with status `product-design`.
-- Public Sites deployment: succeeded on version 2.
+- Public Sites deployment: succeeded on cinematic version 3.
+- Devpost submission: confirmed on the public project page at [devpost.com/software/popp1ns-faith-s-endless-project-atlas](https://devpost.com/software/popp1ns-faith-s-endless-project-atlas).
+- Corrected demo: [youtu.be/m0WohjC_HWM](https://youtu.be/m0WohjC_HWM), embedded in the submitted Devpost project.
 
 ## Known limitations
 
@@ -72,7 +75,7 @@ All three GLBs are byte-identical copies from FaithAI preserved tag `cinematic-b
 - The production Sites environment had no OpenAI server secret at release time. Deterministic search and routing are fully operational; the source-complete GPT-5.6 enhancement remains inactive until a secret can be injected without exposing it through chat, logs, source, or receipts.
 - The lazily loaded Three.js client chunk exceeds the build tool's generic 500 KB warning threshold; the semantic Index and image maps render independently before 3D.
 - Accounts, uploads, comments, payments, public corrections, and real-time collaboration are outside v1.
-- The Canva contest card is saved as an editable branded design. The five-slide Canva generation, HeyGen render, and contest-form submission have separate completion states recorded in `MEDIA_RECEIPT.md` and the submission checklist.
+- The Canva contest card is saved as an editable branded design. The optional five-slide Canva storyboard still has a separate completion state recorded in `MEDIA_RECEIPT.md`; it was not required to complete the submitted Devpost entry.
 
 ## Authorship
 

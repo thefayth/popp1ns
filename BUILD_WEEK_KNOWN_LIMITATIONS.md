@@ -36,6 +36,10 @@ These are deliberate or accepted boundaries of the Build Week release. They shou
 - There is no automatic Git synchronization, issue creation, pull request, repository access, or collaborator authorization.
 - Public rooms do not expose private repositories or prove that a project is accepting contributions.
 
+## Media links
+
+- The exact live-atlas and Prince of Pricing URLs are saved in the YouTube description. YouTube visually truncates them on the watch page and will not make external description links clickable until the channel completes its one-time advanced-features verification. The submitted Devpost project contains an independently clickable live-atlas link.
+
 ## Privacy
 
 - The projection reduces exposure but cannot make public facts private again. Public-safe inclusion must remain an explicit allowlist decision.
@@ -50,4 +54,4 @@ These are deliberate or accepted boundaries of the Build Week release. They shou
 
 ## Release-status rule
 
-Local success, a prepared Sites version, public deployment, and contest submission are different states. `RELEASE_RECEIPT.md` establishes the public launch. A saved contest-submission confirmation is still required before describing POPP1NS as submitted.
+Local success, a prepared Sites version, public deployment, and contest submission are different states. `RELEASE_RECEIPT.md` establishes the public launch, and `SUBMISSION_RECEIPT.md` records the confirmed OpenAI Build Week submission. POPP1NS may now be described as submitted; an OpenAI developer-community/social post remains a separate publishing action.

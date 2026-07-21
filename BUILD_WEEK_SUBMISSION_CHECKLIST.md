@@ -81,12 +81,12 @@ This file is the release gate. Do not describe POPP1NS as launched or submitted 
 - [x] Product description fits the contest form and links to the exact public release.
 - [x] Public Sites smoke test passes in a logged-out browser.
 - [x] Release receipt records the final public URL.
-- [ ] Release receipt records the promoted cinematic Sites version.
+- [x] Release receipt records the promoted cinematic Sites version.
 - [x] Release receipt records the deployed source commit.
 - [x] Release receipt records public-data, asset, and deploy hashes.
-- [ ] Faith completes the final approximately 60-second review.
-- [ ] Faith performs the account-bound final submission action if required.
-- [ ] Submission confirmation is saved as a receipt.
+- [x] Faith authorized the final account-bound submission action.
+- [x] POPP1NS was submitted under the `xlivesstill` Devpost account.
+- [x] Submission confirmation is saved in `SUBMISSION_RECEIPT.md`.
 
 ## Required final build summary
 

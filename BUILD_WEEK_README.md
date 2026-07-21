@@ -52,11 +52,13 @@ Deployment is performed by saving and publishing the verified build as a new Ope
 ## Release facts
 
 - Repository: independent `popp1ns` source repository; FaithAI remains untouched
-- Submission status: public release complete; contest submission remains pending Faith's final review and account-bound submit action
+- Submission status: **submitted to OpenAI Build Week** on Devpost under the `xlivesstill` account
+- Devpost: [devpost.com/software/popp1ns-faith-s-endless-project-atlas](https://devpost.com/software/popp1ns-faith-s-endless-project-atlas)
+- Corrected demo: [youtu.be/m0WohjC_HWM](https://youtu.be/m0WohjC_HWM)
 - Public URL: [popp1ns-endless-project-atlas.indigo-iris-5804.chatgpt.site](https://popp1ns-endless-project-atlas.indigo-iris-5804.chatgpt.site)
-- Sites version: **2**
-- Release commit: `ab42bb47502001b01a5c1ea762ac32ad0de16fad`
-- Release hashes: public atlas `2edfac7d8c4f3a81938ae6686c358541337a6ab297a51ea3875707131e920262`; deploy archive `b4f3afd82189fe13d917329874f7e7d778abb33d536bc220a0252bdfbc4dcd9e`
+- Sites version: **3**
+- Release commit: `b1f1876340f15fd2876838abf5bf6b0f83d415c3`
+- Release hashes: public atlas `2edfac7d8c4f3a81938ae6686c358541337a6ab297a51ea3875707131e920262`; deploy archive `73e29416e7546a11779b5f245a26ac871dfe4253635c8e3743424cd104502d0c`
 
 ## Authorship and Build Week contribution
 

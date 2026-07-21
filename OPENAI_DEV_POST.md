@@ -31,10 +31,10 @@ Build Week did not create this body of work. It gave years of work one demonstra
 ## Media to attach
 
 1. `public/og.png` — 1200 × 630 contest card.
-2. `release-artifacts/video/popp1ns-build-week-editorial-captioned.mp4` — captioned 91-second demo.
-3. `release-artifacts/screenshots/earth-1440x900.png` — cinematic Earth view.
-4. `release-artifacts/screenshots/mobile-earth-320x844.png` — image-first mobile experience.
+2. `release-artifacts/video/popp1ns-build-week-poppins-inspired-captioned.mp4` — corrected captioned 91-second demo.
+3. `release-artifacts/screenshots/cinematic-v3-earth-final-1440x900.png` — cinematic Earth view.
+4. `release-artifacts/screenshots/cinematic-v3-mobile-earth-320x844.png` — image-first mobile experience.
 
 ## Posting boundary
 
-The copy and media are prepared. Publishing the post and completing the contest submission remain account-bound actions by Faith. Save the resulting public post URL and submission confirmation into the release records before marking POPP1NS submitted.
+The copy and media are prepared, and the contest entry is submitted: [view POPP1NS on Devpost](https://devpost.com/software/popp1ns-faith-s-endless-project-atlas). Publishing this separate OpenAI developer-community/social post remains an account-bound action. Save the resulting public post URL into the release records after it is published.
