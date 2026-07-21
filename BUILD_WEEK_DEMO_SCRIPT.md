@@ -26,7 +26,7 @@
 
 **Voice:**
 
-> I can ask the GPT-5.6 guide where something lives. It receives only a small public-safe candidate set and must return entity IDs that exist in the atlas. Here it routes us through Banking to Prince of Pricing.
+> I can ask the public-safe guide where something lives. The released deterministic route works without a model secret. The optional GPT-5.6 layer is source-complete, sees only a small public candidate set, and must return entity IDs that exist in the atlas. Here the guide routes us through Banking to Prince of Pricing.
 
 ## 0:50–1:08 — Open the evidence-backed room
 

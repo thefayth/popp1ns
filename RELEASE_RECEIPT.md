@@ -72,7 +72,7 @@ All three GLBs are byte-identical copies from FaithAI preserved tag `cinematic-b
 - The production Sites environment had no OpenAI server secret at release time. Deterministic search and routing are fully operational; the source-complete GPT-5.6 enhancement remains inactive until a secret can be injected without exposing it through chat, logs, source, or receipts.
 - The lazily loaded Three.js client chunk exceeds the build tool's generic 500 KB warning threshold; the semantic Index and image maps render independently before 3D.
 - Accounts, uploads, comments, payments, public corrections, and real-time collaboration are outside v1.
-- The five-slide Canva generation and contest-form submission have separate account-bound completion receipts.
+- The Canva contest card is saved as an editable branded design. The five-slide Canva generation, HeyGen render, and contest-form submission have separate completion states recorded in `MEDIA_RECEIPT.md` and the submission checklist.
 
 ## Authorship
 
