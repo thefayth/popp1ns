@@ -2,7 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://popp1ns-endless-project-atlas.chatgpt.site"),
+  metadataBase: new URL(
+    "https://popp1ns-endless-project-atlas.indigo-iris-5804.chatgpt.site",
+  ),
   title: "POPP1NS — Faith's Endless Project Atlas",
   description:
     "A source-backed world of Faith Cheltenham's projects, Codex activity, websites, and collaboration paths.",
