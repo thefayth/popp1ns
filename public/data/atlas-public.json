@@ -1,0 +1,2706 @@
+{
+  "version": "popp1ns.atlas.public.v1",
+  "generatedAt": "2026-07-21T08:34:36.330Z",
+  "summary": {
+    "taskRecords": 535,
+    "sourceSignals": 218,
+    "trackedItems": 165,
+    "websites": 92,
+    "publicEntities": 119,
+    "sealedEntities": 7
+  },
+  "entities": [
+    {
+      "id": "family-banking",
+      "kind": "family",
+      "name": "Banking",
+      "summary": "Financial operations, accounting primitives and product-design work.",
+      "status": "source-backed-family",
+      "evidenceClass": "curated-public-projection",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 16,
+        "sourceSignals": 2,
+        "trackedItems": 0
+      }
+    },
+    {
+      "id": "family-childrens-internet",
+      "kind": "family",
+      "name": "Children's Internet",
+      "summary": "Child-safety research, demonstrations and public education.",
+      "status": "source-backed-family",
+      "evidenceClass": "curated-public-projection",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 0
+      }
+    },
+    {
+      "id": "family-faithai",
+      "kind": "family",
+      "name": "FAITHAI",
+      "summary": "Faith-owned AI interfaces, worldmaking and project navigation.",
+      "status": "source-backed-family",
+      "evidenceClass": "curated-public-projection",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 0
+      }
+    },
+    {
+      "id": "organization-xxyyzz-society",
+      "kind": "organization",
+      "name": "XXYYZZ Society",
+      "summary": "Faith Cheltenham's project, governance and provenance ecosystem.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-aixyz-agency-os",
+      "kind": "project",
+      "name": "AIXYZ Agency OS",
+      "summary": "AI services, intake and operations infrastructure.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 5,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-auntie-ai",
+      "kind": "project",
+      "name": "Auntie AI",
+      "summary": "A review-first, culturally aware AI workflow.",
+      "parentId": "world-popp1ns",
+      "status": "deployed-or-historical-deploy",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-binet",
+      "kind": "project",
+      "name": "BINET Restoration and Works",
+      "summary": "A bisexual-community archive and restoration program.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 3,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-binet-bidtf",
+      "kind": "project",
+      "name": "BiNet × biDTF",
+      "summary": "A bisexual and pansexual community product prototype.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-black2africa",
+      "kind": "project",
+      "name": "Black2Africa",
+      "summary": "A community, trade and partnership platform.",
+      "parentId": "world-popp1ns",
+      "status": "held-or-historical",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 4,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-blackpeople-ai-lab",
+      "kind": "project",
+      "name": "BlackPeople AI Lab",
+      "summary": "An operating frame for Black-centered AI products and public-interest experiments.",
+      "parentId": "world-popp1ns",
+      "status": "launch-brief",
+      "evidenceClass": "launch-brief",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-childrens-internet",
+      "kind": "project",
+      "name": "The Children's Internet",
+      "summary": "A child-safety education and safer-internet product world.",
+      "parentId": "family-childrens-internet",
+      "status": "deployed-or-historical-deploy",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 4,
+        "sourceSignals": 1,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-clitz-network",
+      "kind": "project",
+      "name": "CLITZ Galaxy Network",
+      "summary": "A creator and community network with distinct public and operator surfaces.",
+      "parentId": "world-popp1ns",
+      "status": "held-or-historical",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 23,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-community-ai-core",
+      "kind": "project",
+      "name": "Community AI Core",
+      "summary": "A community-rooted AI product and evaluation direction.",
+      "parentId": "world-popp1ns",
+      "status": "concept",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-diverse-data-centers",
+      "kind": "project",
+      "name": "Diverse Data Centers",
+      "summary": "A community-infrastructure and investor-readiness project.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 1,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-f1ghtback",
+      "kind": "project",
+      "name": "BigStick / f1ghtback",
+      "summary": "A review-first civic and legal-information toolset.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 61,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-faithai",
+      "kind": "project",
+      "name": "FAITHAI",
+      "summary": "A founder-centered social network and visual project world.",
+      "parentId": "family-faithai",
+      "status": "source-backed",
+      "evidenceClass": "source-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 2,
+        "sourceSignals": 3,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-faithcheltenham-site",
+      "kind": "project",
+      "name": "FaithCheltenham.com",
+      "summary": "Faith's portfolio and public proof platform.",
+      "parentId": "world-popp1ns",
+      "status": "deployed-or-historical-deploy",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 25,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-fantasia",
+      "kind": "project",
+      "name": "Fantasia",
+      "summary": "Faith's local AI operations conductor.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 2,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-fayth-proof-container",
+      "kind": "project",
+      "name": "FAYTH Proof Container",
+      "summary": "An encrypted proof and provenance desktop product.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 2,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-fayth-visual-engine",
+      "kind": "project",
+      "name": "FAYTH Visual Engine",
+      "summary": "A creative-direction and visual-provenance platform.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 15,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-hydrogel-world",
+      "kind": "project",
+      "name": "Hydrogel World",
+      "summary": "A climate and food-technology venture presentation.",
+      "parentId": "world-popp1ns",
+      "status": "held-or-historical",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 2,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-leaps-of-faith",
+      "kind": "project",
+      "name": "Leaps of Faith",
+      "summary": "A poetry and narration experience.",
+      "parentId": "world-popp1ns",
+      "status": "held-or-historical",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 1,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-listenup",
+      "kind": "project",
+      "name": "ListenUp",
+      "summary": "A local transcription desktop product.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 1,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-movement-memory",
+      "kind": "project",
+      "name": "BlackPeople AI: Movement Memory",
+      "summary": "A source-aware movement-history retrieval concept and launch brief.",
+      "parentId": "project-blackpeople-ai-lab",
+      "status": "launch-brief",
+      "evidenceClass": "launch-brief",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-papercut",
+      "kind": "project",
+      "name": "Papercut",
+      "summary": "Review-first paperwork automation.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 6,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-prince-of-pricing",
+      "kind": "project",
+      "name": "Prince of Pricing",
+      "summary": "An open-source savings-intelligence wallet designed from reusable Banking primitives.",
+      "parentId": "family-banking",
+      "status": "product-design",
+      "evidenceClass": "codex-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-story-arena",
+      "kind": "project",
+      "name": "Story Arena",
+      "summary": "A creative story and screenwriting platform.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 3,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-thankfish",
+      "kind": "project",
+      "name": "ThankFish",
+      "summary": "A multilingual translation product.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 2,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-thefayth",
+      "kind": "project",
+      "name": "THEFAYTH",
+      "summary": "A community, forum and AI-literacy space.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 8,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "project-titz",
+      "kind": "project",
+      "name": "TITZ",
+      "summary": "A public-resource and private-operator system.",
+      "parentId": "world-popp1ns",
+      "status": "tracked",
+      "evidenceClass": "audit-backed",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 4,
+        "trackedItems": 1
+      }
+    },
+    {
+      "id": "route-https-binetusa-org-binet-app-98e2863c",
+      "kind": "route",
+      "name": "binetusa.org/binet-app/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-binetusa-org-7325c2ca",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://binetusa.org/binet-app/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-about-47c97ccf",
+      "kind": "route",
+      "name": "black2africa.xyz/about/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/about/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-community-calendar-1580dec5",
+      "kind": "route",
+      "name": "black2africa.xyz/community-calendar/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/community-calendar/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-how-to-join-a8abc872",
+      "kind": "route",
+      "name": "black2africa.xyz/how-to-join/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/how-to-join/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-next-event-3e447912",
+      "kind": "route",
+      "name": "black2africa.xyz/next-event/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/next-event/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-support-guides-how-to-joi-bc09eca0",
+      "kind": "route",
+      "name": "black2africa.xyz/support-guides/how-to-join-when-zoom-is-difficult/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/support-guides/how-to-join-when-zoom-is-difficult/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-terms-and-conditions-07102adc",
+      "kind": "route",
+      "name": "black2africa.xyz/terms-and-conditions/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/terms-and-conditions/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-updates-welcome-to-the-bl-e0cea483",
+      "kind": "route",
+      "name": "black2africa.xyz/updates/welcome-to-the-black2africa-hub/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/updates/welcome-to-the-black2africa-hub/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-volunteer-6d4408e8",
+      "kind": "route",
+      "name": "black2africa.xyz/volunteer/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/volunteer/"
+    },
+    {
+      "id": "route-https-black2africa-xyz-whatsapp-help-0df3676e",
+      "kind": "route",
+      "name": "black2africa.xyz/whatsapp-help/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-black2africa-xyz-719bc08c",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://black2africa.xyz/whatsapp-help/"
+    },
+    {
+      "id": "route-https-clitz-xyz-academy-1358ac24",
+      "kind": "route",
+      "name": "clitz.xyz/academy/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/academy/"
+    },
+    {
+      "id": "route-https-clitz-xyz-book-b4fb9596",
+      "kind": "route",
+      "name": "clitz.xyz/book/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/book/"
+    },
+    {
+      "id": "route-https-clitz-xyz-booking-dbf1240f",
+      "kind": "route",
+      "name": "clitz.xyz/booking/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/booking/"
+    },
+    {
+      "id": "route-https-clitz-xyz-community-guidelines-cabadc27",
+      "kind": "route",
+      "name": "clitz.xyz/community-guidelines/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/community-guidelines/"
+    },
+    {
+      "id": "route-https-clitz-xyz-creator-apply-83102230",
+      "kind": "route",
+      "name": "clitz.xyz/creator-apply/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/creator-apply/"
+    },
+    {
+      "id": "route-https-clitz-xyz-creators-66fe716c",
+      "kind": "route",
+      "name": "clitz.xyz/creators/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/creators/"
+    },
+    {
+      "id": "route-https-clitz-xyz-gallery-63268f73",
+      "kind": "route",
+      "name": "clitz.xyz/gallery",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/gallery"
+    },
+    {
+      "id": "route-https-clitz-xyz-healthz-36051b46",
+      "kind": "route",
+      "name": "clitz.xyz/healthz",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/healthz"
+    },
+    {
+      "id": "route-https-clitz-xyz-images-24288ac7",
+      "kind": "route",
+      "name": "clitz.xyz/images",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/images"
+    },
+    {
+      "id": "route-https-clitz-xyz-inbox-4b3edc95",
+      "kind": "route",
+      "name": "clitz.xyz/inbox",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/inbox"
+    },
+    {
+      "id": "route-https-clitz-xyz-media-033df124",
+      "kind": "route",
+      "name": "clitz.xyz/media",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/media"
+    },
+    {
+      "id": "route-https-clitz-xyz-messages-2e5dd993",
+      "kind": "route",
+      "name": "clitz.xyz/messages",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/messages"
+    },
+    {
+      "id": "route-https-clitz-xyz-platform-policies-6b550278",
+      "kind": "route",
+      "name": "clitz.xyz/platform-policies/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/platform-policies/"
+    },
+    {
+      "id": "route-https-clitz-xyz-privacy-275dce99",
+      "kind": "route",
+      "name": "clitz.xyz/privacy/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/privacy/"
+    },
+    {
+      "id": "route-https-clitz-xyz-studio-9960e063",
+      "kind": "route",
+      "name": "clitz.xyz/studio",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/studio"
+    },
+    {
+      "id": "route-https-clitz-xyz-terms-4dc58742",
+      "kind": "route",
+      "name": "clitz.xyz/terms/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/terms/"
+    },
+    {
+      "id": "route-https-clitz-xyz-upload-ab467549",
+      "kind": "route",
+      "name": "clitz.xyz/upload",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-clitz-xyz-c04716a8",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://clitz.xyz/upload"
+    },
+    {
+      "id": "route-https-dickz-xyz-evidence-handling-bef29b64",
+      "kind": "route",
+      "name": "dickz.xyz/evidence-handling/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-dickz-xyz-4032dcbd",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://dickz.xyz/evidence-handling/"
+    },
+    {
+      "id": "route-https-dickz-xyz-report-harm-d54c6ac8",
+      "kind": "route",
+      "name": "dickz.xyz/report-harm/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-dickz-xyz-4032dcbd",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://dickz.xyz/report-harm/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-about-c7861a82",
+      "kind": "route",
+      "name": "faithcheltenham.com/about/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/about/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-ai-screenwriters-19fc508d",
+      "kind": "route",
+      "name": "faithcheltenham.com/ai-screenwriters/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/ai-screenwriters/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-contact-c1fe58ec",
+      "kind": "route",
+      "name": "faithcheltenham.com/contact/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/contact/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-data-centers-70a3ce46",
+      "kind": "route",
+      "name": "faithcheltenham.com/data-centers",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/data-centers"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-data-centers-faq-0600b84f",
+      "kind": "route",
+      "name": "faithcheltenham.com/data-centers/faq",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/data-centers/faq"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-data-centers-impact-18695344",
+      "kind": "route",
+      "name": "faithcheltenham.com/data-centers/impact",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/data-centers/impact"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-data-centers-investor--53161ab3",
+      "kind": "route",
+      "name": "faithcheltenham.com/data-centers/investor-access",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/data-centers/investor-access"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-data-centers-opportuni-0de46dab",
+      "kind": "route",
+      "name": "faithcheltenham.com/data-centers/opportunity",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/data-centers/opportunity"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-data-centers-team-71b941a8",
+      "kind": "route",
+      "name": "faithcheltenham.com/data-centers/team",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/data-centers/team"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-fightback-8664b6ed",
+      "kind": "route",
+      "name": "faithcheltenham.com/fightback",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/fightback"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-heartspace-27d8d5ee",
+      "kind": "route",
+      "name": "faithcheltenham.com/heartspace/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/heartspace/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-husbandmart-0198b73b",
+      "kind": "route",
+      "name": "faithcheltenham.com/husbandmart/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/husbandmart/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-bbd5ef8a",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-deck-html-2cd323af",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel/deck.html",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel/deck.html"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-world-a2092464",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel-world/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel-world/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-world-deck-ht-1b076e6f",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel-world/deck.html",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel-world/deck.html"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-world-investo-4d6974ea",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel-world/investor-faq.html",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel-world/investor-faq.html"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-world-ip-port-3f6272ba",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel-world/ip-portfolio.html",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel-world/ip-portfolio.html"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-world-project-30721973",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel-world/project-brief.html",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel-world/project-brief.html"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-world-technic-066be1f6",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel-world/technical-diligence.html",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel-world/technical-diligence.html"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-hydrogel-world-validat-042fec0f",
+      "kind": "route",
+      "name": "faithcheltenham.com/hydrogel-world/validation-demo.html",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/hydrogel-world/validation-demo.html"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kids-internet-safety-058df10a",
+      "kind": "route",
+      "name": "faithcheltenham.com/kids-internet-safety/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kids-internet-safety/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kidsinternet-dba0a6b6",
+      "kind": "route",
+      "name": "faithcheltenham.com/kidsinternet/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kidsinternet/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kidsinternet-demo-79650335",
+      "kind": "route",
+      "name": "faithcheltenham.com/kidsinternet/demo",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kidsinternet/demo"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kidsinternet-pitch-exp-69d6c7c5",
+      "kind": "route",
+      "name": "faithcheltenham.com/kidsinternet/pitch/experience",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kidsinternet/pitch/experience"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kidsinternet-pitch-fam-331f4734",
+      "kind": "route",
+      "name": "faithcheltenham.com/kidsinternet/pitch/family",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kidsinternet/pitch/family"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kidsinternet-pitch-rol-4c930c97",
+      "kind": "route",
+      "name": "faithcheltenham.com/kidsinternet/pitch/rollout",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kidsinternet/pitch/rollout"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kidsinternet-pitch-saf-c89fdab8",
+      "kind": "route",
+      "name": "faithcheltenham.com/kidsinternet/pitch/safety",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kidsinternet/pitch/safety"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kidsinternet-pitch-vis-893f6ba1",
+      "kind": "route",
+      "name": "faithcheltenham.com/kidsinternet/pitch/vision",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kidsinternet/pitch/vision"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-kidsinternet-system-b8ce5c7f",
+      "kind": "route",
+      "name": "faithcheltenham.com/kidsinternet/system",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/kidsinternet/system"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-projects-5e7027c2",
+      "kind": "route",
+      "name": "faithcheltenham.com/projects/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/projects/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-projects-husbandmart-ce7a1aec",
+      "kind": "route",
+      "name": "faithcheltenham.com/projects/husbandmart/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/projects/husbandmart/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-projects-hydrogel-worl-def99e1e",
+      "kind": "route",
+      "name": "faithcheltenham.com/projects/hydrogel-world/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/projects/hydrogel-world/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-services-97923fab",
+      "kind": "route",
+      "name": "faithcheltenham.com/services/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/services/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-team-portal-58b9809c",
+      "kind": "route",
+      "name": "faithcheltenham.com/team-portal/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "live-at-last-check",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/team-portal/"
+    },
+    {
+      "id": "route-https-faithcheltenham-com-thanksfish-ea15f0ac",
+      "kind": "route",
+      "name": "faithcheltenham.com/thanksfish/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-faithcheltenham-com-7cd1dc79",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://faithcheltenham.com/thanksfish/"
+    },
+    {
+      "id": "route-https-ops-faithcheltenham-com-wp-admin-admin-php-07b6d472",
+      "kind": "route",
+      "name": "ops.faithcheltenham.com/wp-admin/admin.php?page=codex-linkedin-desk",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-ops-faithcheltenham-com-1f23755f",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://ops.faithcheltenham.com/wp-admin/admin.php?page=codex-linkedin-desk"
+    },
+    {
+      "id": "route-https-thefayth-net-about-ff395146",
+      "kind": "route",
+      "name": "thefayth.net/about/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/about/"
+    },
+    {
+      "id": "route-https-thefayth-net-advocacy-8f03c759",
+      "kind": "route",
+      "name": "thefayth.net/advocacy/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/advocacy/"
+    },
+    {
+      "id": "route-https-thefayth-net-campaign-d6954ae6",
+      "kind": "route",
+      "name": "thefayth.net/campaign/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/campaign/"
+    },
+    {
+      "id": "route-https-thefayth-net-contact-042fc60e",
+      "kind": "route",
+      "name": "thefayth.net/contact/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/contact/"
+    },
+    {
+      "id": "route-https-thefayth-net-forum-957e57ae",
+      "kind": "route",
+      "name": "thefayth.net/forum/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/forum/"
+    },
+    {
+      "id": "route-https-thefayth-net-leaps-5b467825",
+      "kind": "route",
+      "name": "thefayth.net/leaps",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/leaps"
+    },
+    {
+      "id": "route-https-thefayth-net-leaps-poems-7bslug-7d-f311c91a",
+      "kind": "route",
+      "name": "thefayth.net/leaps/poems/%7Bslug%7D",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/leaps/poems/%7Bslug%7D"
+    },
+    {
+      "id": "route-https-thefayth-net-media-0765d5a1",
+      "kind": "route",
+      "name": "thefayth.net/media/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/media/"
+    },
+    {
+      "id": "route-https-thefayth-net-projects-9cb6ef0d",
+      "kind": "route",
+      "name": "thefayth.net/projects/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/projects/"
+    },
+    {
+      "id": "route-https-thefayth-net-projects-xxyyzz-society-c70428dc",
+      "kind": "route",
+      "name": "thefayth.net/projects/xxyyzz-society/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-thefayth-net-168d1f03",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefayth.net/projects/xxyyzz-society/"
+    },
+    {
+      "id": "route-https-vault-dickz-xyz-dickz-vault-54b0a8bc",
+      "kind": "route",
+      "name": "vault.dickz.xyz/dickz-vault/",
+      "summary": "A tracked route beneath its public website.",
+      "parentId": "site-vault-dickz-xyz-b669ce7f",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://vault.dickz.xyz/dickz-vault/"
+    },
+    {
+      "id": "sealed-codex-activity",
+      "kind": "sealed",
+      "name": "Sealed Codex activity",
+      "summary": "Private task activity represented by count only; titles and locations are never published.",
+      "status": "sealed",
+      "evidenceClass": "read-only-codex-metadata",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 513
+      }
+    },
+    {
+      "id": "sealed-ledger-active-and-source-backed",
+      "kind": "sealed",
+      "name": "Sealed active and source backed",
+      "summary": "Private or non-allowlisted tracked work represented by count only.",
+      "status": "sealed",
+      "evidenceClass": "privacy-projection",
+      "visibility": "public",
+      "counts": {
+        "trackedItems": 84
+      }
+    },
+    {
+      "id": "sealed-ledger-concepts-and-designs",
+      "kind": "sealed",
+      "name": "Sealed concepts and designs",
+      "summary": "Private or non-allowlisted tracked work represented by count only.",
+      "status": "sealed",
+      "evidenceClass": "privacy-projection",
+      "visibility": "public",
+      "counts": {
+        "trackedItems": 15
+      }
+    },
+    {
+      "id": "sealed-ledger-holds-and-history",
+      "kind": "sealed",
+      "name": "Sealed holds and history",
+      "summary": "Private or non-allowlisted tracked work represented by count only.",
+      "status": "sealed",
+      "evidenceClass": "privacy-projection",
+      "visibility": "public",
+      "counts": {
+        "trackedItems": 8
+      }
+    },
+    {
+      "id": "sealed-ledger-other-tracked-work",
+      "kind": "sealed",
+      "name": "Sealed other tracked work",
+      "summary": "Private or non-allowlisted tracked work represented by count only.",
+      "status": "sealed",
+      "evidenceClass": "privacy-projection",
+      "visibility": "public",
+      "counts": {
+        "trackedItems": 31
+      }
+    },
+    {
+      "id": "sealed-non-https-web-records",
+      "kind": "sealed",
+      "name": "Sealed legacy web records",
+      "summary": "Legacy non-HTTPS addresses are represented by count and are not published as links.",
+      "status": "sealed",
+      "evidenceClass": "privacy-and-transport-projection",
+      "visibility": "public",
+      "counts": {
+        "websiteRecords": 3
+      }
+    },
+    {
+      "id": "sealed-source-signals",
+      "kind": "sealed",
+      "name": "Sealed source signals",
+      "summary": "Non-allowlisted source markers represented by count only.",
+      "status": "sealed",
+      "evidenceClass": "privacy-projection",
+      "visibility": "public",
+      "counts": {
+        "sourceSignals": 44
+      }
+    },
+    {
+      "id": "site-aixyz-tech-3ba5179a",
+      "kind": "website",
+      "name": "aixyz.tech",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "live-continuity",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://aixyz.tech/"
+    },
+    {
+      "id": "site-binetusa-org-7325c2ca",
+      "kind": "website",
+      "name": "binetusa.org",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "live-continuity",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 3
+      },
+      "publicUrl": "https://binetusa.org/"
+    },
+    {
+      "id": "site-black2africa-xyz-719bc08c",
+      "kind": "website",
+      "name": "black2africa.xyz",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "live",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 10
+      },
+      "publicUrl": "https://black2africa.xyz/"
+    },
+    {
+      "id": "site-clitz-xyz-c04716a8",
+      "kind": "website",
+      "name": "clitz.xyz",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 18
+      },
+      "publicUrl": "https://clitz.xyz/"
+    },
+    {
+      "id": "site-dickz-xyz-4032dcbd",
+      "kind": "website",
+      "name": "dickz.xyz",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 3
+      },
+      "publicUrl": "https://dickz.xyz/"
+    },
+    {
+      "id": "site-faithcheltenham-com-7cd1dc79",
+      "kind": "website",
+      "name": "faithcheltenham.com",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 37
+      },
+      "publicUrl": "https://faithcheltenham.com/"
+    },
+    {
+      "id": "site-ops-faithcheltenham-com-1f23755f",
+      "kind": "website",
+      "name": "ops.faithcheltenham.com",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 2
+      },
+      "publicUrl": "https://ops.faithcheltenham.com/"
+    },
+    {
+      "id": "site-thefayth-net-168d1f03",
+      "kind": "website",
+      "name": "thefayth.net",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "live",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 11
+      },
+      "publicUrl": "https://thefayth.net/"
+    },
+    {
+      "id": "site-thefaythai-indigo-iris-5804-chatgpt-site-52c7740d",
+      "kind": "website",
+      "name": "thefaythai.indigo-iris-5804.chatgpt.site",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "live",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://thefaythai.indigo-iris-5804.chatgpt.site/"
+    },
+    {
+      "id": "site-titz-wtf-ef420dae",
+      "kind": "website",
+      "name": "titz.wtf",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 1
+      },
+      "publicUrl": "https://titz.wtf/"
+    },
+    {
+      "id": "site-vault-dickz-xyz-b669ce7f",
+      "kind": "website",
+      "name": "vault.dickz.xyz",
+      "summary": "A tracked public web surface in Faith's project ecosystem.",
+      "status": "tracked-not-freshly-verified",
+      "evidenceClass": "public-url-catalog",
+      "visibility": "public",
+      "counts": {
+        "catalogRecords": 2
+      },
+      "publicUrl": "https://vault.dickz.xyz/"
+    },
+    {
+      "id": "world-popp1ns",
+      "kind": "world",
+      "name": "POPP1NS",
+      "summary": "Faith's endless, receipt-backed project atlas.",
+      "status": "build-week-launch",
+      "evidenceClass": "curated-public-projection",
+      "visibility": "public",
+      "counts": {
+        "taskActivity": 0,
+        "sourceSignals": 0,
+        "trackedItems": 0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "family-banking",
+      "to": "project-prince-of-pricing",
+      "relationship": "contains",
+      "evidence": "codex-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "family-childrens-internet",
+      "to": "project-childrens-internet",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "family-faithai",
+      "to": "project-faithai",
+      "relationship": "contains",
+      "evidence": "source-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "project-aixyz-agency-os",
+      "to": "site-aixyz-tech-3ba5179a",
+      "relationship": "deployed-at",
+      "evidence": "deployment-snapshot",
+      "visibility": "public"
+    },
+    {
+      "from": "project-binet",
+      "to": "site-binetusa-org-7325c2ca",
+      "relationship": "deployed-at",
+      "evidence": "deployment-snapshot",
+      "visibility": "public"
+    },
+    {
+      "from": "project-black2africa",
+      "to": "site-black2africa-xyz-719bc08c",
+      "relationship": "deployed-at",
+      "evidence": "deployment-snapshot",
+      "visibility": "public"
+    },
+    {
+      "from": "project-blackpeople-ai-lab",
+      "to": "project-movement-memory",
+      "relationship": "contains",
+      "evidence": "launch-brief",
+      "visibility": "public"
+    },
+    {
+      "from": "project-faithai",
+      "to": "site-thefaythai-indigo-iris-5804-chatgpt-site-52c7740d",
+      "relationship": "deployed-at",
+      "evidence": "deployment-snapshot",
+      "visibility": "public"
+    },
+    {
+      "from": "project-faithcheltenham-site",
+      "to": "site-faithcheltenham-com-7cd1dc79",
+      "relationship": "deployed-at",
+      "evidence": "deployment-snapshot",
+      "visibility": "public"
+    },
+    {
+      "from": "project-thefayth",
+      "to": "site-thefayth-net-168d1f03",
+      "relationship": "deployed-at",
+      "evidence": "deployment-snapshot",
+      "visibility": "public"
+    },
+    {
+      "from": "site-binetusa-org-7325c2ca",
+      "to": "route-https-binetusa-org-binet-app-98e2863c",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-about-47c97ccf",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-community-calendar-1580dec5",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-how-to-join-a8abc872",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-next-event-3e447912",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-support-guides-how-to-joi-bc09eca0",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-terms-and-conditions-07102adc",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-updates-welcome-to-the-bl-e0cea483",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-volunteer-6d4408e8",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-black2africa-xyz-719bc08c",
+      "to": "route-https-black2africa-xyz-whatsapp-help-0df3676e",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-academy-1358ac24",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-book-b4fb9596",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-booking-dbf1240f",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-community-guidelines-cabadc27",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-creator-apply-83102230",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-creators-66fe716c",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-gallery-63268f73",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-healthz-36051b46",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-images-24288ac7",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-inbox-4b3edc95",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-media-033df124",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-messages-2e5dd993",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-platform-policies-6b550278",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-privacy-275dce99",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-studio-9960e063",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-terms-4dc58742",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-clitz-xyz-c04716a8",
+      "to": "route-https-clitz-xyz-upload-ab467549",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-dickz-xyz-4032dcbd",
+      "to": "route-https-dickz-xyz-evidence-handling-bef29b64",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-dickz-xyz-4032dcbd",
+      "to": "route-https-dickz-xyz-report-harm-d54c6ac8",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-about-c7861a82",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-ai-screenwriters-19fc508d",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-contact-c1fe58ec",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-data-centers-70a3ce46",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-data-centers-faq-0600b84f",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-data-centers-impact-18695344",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-data-centers-investor--53161ab3",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-data-centers-opportuni-0de46dab",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-data-centers-team-71b941a8",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-fightback-8664b6ed",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-heartspace-27d8d5ee",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-husbandmart-0198b73b",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-bbd5ef8a",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-deck-html-2cd323af",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-world-a2092464",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-world-deck-ht-1b076e6f",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-world-investo-4d6974ea",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-world-ip-port-3f6272ba",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-world-project-30721973",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-world-technic-066be1f6",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-hydrogel-world-validat-042fec0f",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kids-internet-safety-058df10a",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kidsinternet-dba0a6b6",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kidsinternet-demo-79650335",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kidsinternet-pitch-exp-69d6c7c5",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kidsinternet-pitch-fam-331f4734",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kidsinternet-pitch-rol-4c930c97",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kidsinternet-pitch-saf-c89fdab8",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kidsinternet-pitch-vis-893f6ba1",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-kidsinternet-system-b8ce5c7f",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-projects-5e7027c2",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-projects-husbandmart-ce7a1aec",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-projects-hydrogel-worl-def99e1e",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-services-97923fab",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-team-portal-58b9809c",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-faithcheltenham-com-7cd1dc79",
+      "to": "route-https-faithcheltenham-com-thanksfish-ea15f0ac",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-ops-faithcheltenham-com-1f23755f",
+      "to": "route-https-ops-faithcheltenham-com-wp-admin-admin-php-07b6d472",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-about-ff395146",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-advocacy-8f03c759",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-campaign-d6954ae6",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-contact-042fc60e",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-forum-957e57ae",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-leaps-5b467825",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-leaps-poems-7bslug-7d-f311c91a",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-media-0765d5a1",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-projects-9cb6ef0d",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-thefayth-net-168d1f03",
+      "to": "route-https-thefayth-net-projects-xxyyzz-society-c70428dc",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "site-vault-dickz-xyz-b669ce7f",
+      "to": "route-https-vault-dickz-xyz-dickz-vault-54b0a8bc",
+      "relationship": "routes-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "family-banking",
+      "relationship": "contains",
+      "evidence": "atlas-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "family-childrens-internet",
+      "relationship": "contains",
+      "evidence": "atlas-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "family-faithai",
+      "relationship": "contains",
+      "evidence": "atlas-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "organization-xxyyzz-society",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-aixyz-agency-os",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-auntie-ai",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-binet",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-binet-bidtf",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-black2africa",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-blackpeople-ai-lab",
+      "relationship": "contains",
+      "evidence": "launch-brief",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-clitz-network",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-community-ai-core",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-diverse-data-centers",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-f1ghtback",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-faithcheltenham-site",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-fantasia",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-fayth-proof-container",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-fayth-visual-engine",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-hydrogel-world",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-leaps-of-faith",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-listenup",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-papercut",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-story-arena",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-thankfish",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-thefayth",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "project-titz",
+      "relationship": "contains",
+      "evidence": "audit-backed",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "sealed-codex-activity",
+      "relationship": "contains",
+      "evidence": "privacy-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "sealed-ledger-active-and-source-backed",
+      "relationship": "contains",
+      "evidence": "privacy-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "sealed-ledger-concepts-and-designs",
+      "relationship": "contains",
+      "evidence": "privacy-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "sealed-ledger-holds-and-history",
+      "relationship": "contains",
+      "evidence": "privacy-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "sealed-ledger-other-tracked-work",
+      "relationship": "contains",
+      "evidence": "privacy-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "sealed-non-https-web-records",
+      "relationship": "contains",
+      "evidence": "privacy-and-transport-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "sealed-source-signals",
+      "relationship": "contains",
+      "evidence": "privacy-projection",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-aixyz-tech-3ba5179a",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-binetusa-org-7325c2ca",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-black2africa-xyz-719bc08c",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-clitz-xyz-c04716a8",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-dickz-xyz-4032dcbd",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-faithcheltenham-com-7cd1dc79",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-ops-faithcheltenham-com-1f23755f",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-thefayth-net-168d1f03",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-thefaythai-indigo-iris-5804-chatgpt-site-52c7740d",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-titz-wtf-ef420dae",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    },
+    {
+      "from": "world-popp1ns",
+      "to": "site-vault-dickz-xyz-b669ce7f",
+      "relationship": "opens-to",
+      "evidence": "public-url-catalog",
+      "visibility": "public"
+    }
+  ],
+  "featured": [
+    "family-banking",
+    "project-prince-of-pricing",
+    "project-movement-memory",
+    "project-childrens-internet",
+    "project-faithai"
+  ]
+}

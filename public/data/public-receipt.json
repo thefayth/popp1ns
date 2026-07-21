@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "popp1ns.atlas.receipt.v1",
+  "projectionVersion": "2026-07-21.v1",
+  "generatedAt": "2026-07-21T08:34:36.330Z",
+  "sources": {
+    "codexActivity": {
+      "records": 535,
+      "archived": 32,
+      "unarchived": 503,
+      "workspaceBuckets": 59,
+      "newestActivityAt": "2026-07-21T08:34:35.000Z",
+      "mode": "read-only"
+    },
+    "filesystemSignals": {
+      "records": 218,
+      "sourceSnapshot": "XXYYZZ_Filesystem_Project_Signals.csv",
+      "sha256": "8618bdfa77ab8fee78716c956e0d9d59d15004e77a94718ff32c5dfbcd7624d9"
+    },
+    "trackedProjects": {
+      "records": 165,
+      "sourceSnapshot": "XXYYZZ_Expanded_Project_and_Product_Ledger.csv",
+      "sha256": "510ce117c20c28cce2f3eedba3c5e8fa32a270050f374b984ccb972871dc486f"
+    },
+    "websites": {
+      "records": 92,
+      "httpsRecords": 89,
+      "uniquePublishedUrls": 88,
+      "sealedNonHttpsRecords": 3,
+      "sourceSnapshot": "master-project-url-list.md",
+      "sha256": "f2ec499ec3f9dfddfb9ea0a32576ef66d7f7072861bb0d84643b26035e5e8ae1"
+    },
+    "deploymentEvidence": {
+      "observedAt": "2026-07-17T00:00:00.000Z",
+      "sourceSnapshot": "XXYYZZ_Deployment_and_Domain_Status.md",
+      "sha256": "d70c01f47f96025492b5ba13dbbb2b111c29dd7d489237d91144ab764b0be1e5"
+    }
+  },
+  "projection": {
+    "explicitTrackedProjects": 27,
+    "sealedTrackedProjects": 138,
+    "assignedSourceSignals": 174,
+    "sealedSourceSignals": 44,
+    "assignedCodexTaskRecords": 22,
+    "sealedCodexTaskRecords": 513,
+    "privacyPolicy": "Only explicit public allowlist names and public URL-catalog records are named; every other record is count-only."
+  },
+  "limitations": [
+    "Website status is a recorded observation, not a continuous uptime guarantee.",
+    "Source-signal and tracked-item files are July 2026 audit snapshots; Codex activity is refreshed at build time.",
+    "Sealed counts intentionally prevent reconstruction of private work."
+  ],
+  "artifact": {
+    "file": "atlas-public.json",
+    "bytes": 87676,
+    "sha256": "2edfac7d8c4f3a81938ae6686c358541337a6ab297a51ea3875707131e920262"
+  }
+}
