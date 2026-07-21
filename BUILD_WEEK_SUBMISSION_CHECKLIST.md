@@ -73,16 +73,16 @@ This file is the release gate. Do not describe POPP1NS as launched or submitted 
 ## Media and submission
 
 - [ ] Five-slide Canva storyboard uses the XXYYZZ Society brand kit: threshold, topology, Prince of Pricing route, privacy/provenance, founder impact.
-- [ ] 1200×630 contest card is exported and visually checked.
+- [x] 1200×630 contest card is exported and visually checked.
 - [ ] 90–120 second demo follows the approved script and shows the verified release.
 - [ ] Captions are added and names are spelled correctly.
 - [ ] Backup deterministic-fallback recording exists.
 - [ ] Product description fits the contest form and links to the exact public release.
-- [ ] Public Sites smoke test passes in a logged-out browser.
-- [ ] Release receipt records **TODO: FINAL_PUBLIC_URL**.
-- [ ] Release receipt records **TODO: FINAL_SITES_VERSION**.
-- [ ] Release receipt records **TODO: FINAL_COMMIT**.
-- [ ] Release receipt records **TODO: FINAL_ARTIFACT_HASHES**.
+- [x] Public Sites smoke test passes in a logged-out browser.
+- [x] Release receipt records the final public URL.
+- [x] Release receipt records Sites version 2.
+- [x] Release receipt records the deployed source commit.
+- [x] Release receipt records public-data, asset, and deploy hashes.
 - [ ] Faith completes the final approximately 60-second review.
 - [ ] Faith performs the account-bound final submission action if required.
 - [ ] Submission confirmation is saved as a receipt.

@@ -51,12 +51,12 @@ Deployment is performed by saving and publishing the verified build as a new Ope
 
 ## Release facts
 
-- Local repository: `C:\Users\faith\Documents\Codex\2026-07-20\popp1ns`
-- Submission status: release candidate in progress; use the checklist before representing it as submitted
-- Public URL: **TODO: FINAL_PUBLIC_URL**
-- Sites version: **TODO: FINAL_SITES_VERSION**
-- Release commit: **TODO: FINAL_COMMIT**
-- Release hashes: **TODO: FINAL_ARTIFACT_HASHES**
+- Repository: independent `popp1ns` source repository; FaithAI remains untouched
+- Submission status: public release complete; contest submission remains pending Faith's final review and account-bound submit action
+- Public URL: [popp1ns-endless-project-atlas.indigo-iris-5804.chatgpt.site](https://popp1ns-endless-project-atlas.indigo-iris-5804.chatgpt.site)
+- Sites version: **2**
+- Release commit: `ab42bb47502001b01a5c1ea762ac32ad0de16fad`
+- Release hashes: public atlas `2edfac7d8c4f3a81938ae6686c358541337a6ab297a51ea3875707131e920262`; deploy archive `b4f3afd82189fe13d917329874f7e7d778abb33d536bc220a0252bdfbc4dcd9e`
 
 ## Authorship and Build Week contribution
 

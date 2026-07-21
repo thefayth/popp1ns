@@ -18,7 +18,8 @@ These are deliberate or accepted boundaries of the Build Week release. They shou
 - The guide is a navigator, not an open-domain assistant. It has no web search, private-file access, or authority to answer unrelated questions.
 - Model output is validated against public entity IDs, but natural-language explanations may still be less precise than the underlying room data. The cited room remains authoritative.
 - Daily call limits may trigger the deterministic fallback during high traffic.
-- VPS fallback can ship the static atlas without the GPT endpoint if safe server-side credential injection is unavailable.
+- The deployed Sites environment did not contain an OpenAI server secret at release time. POPP1NS therefore launches with its fully functional deterministic guide; the validated GPT-5.6 enhancement is present in source but inactive until a secret can be injected without exposing or copying it through logs.
+- VPS fallback was not activated because Sites built and published successfully.
 
 ## 3D and accessibility
 
@@ -49,4 +50,4 @@ These are deliberate or accepted boundaries of the Build Week release. They shou
 
 ## Release-status rule
 
-Local success, a prepared Sites version, public deployment, and contest submission are different states. Only the release receipt and saved submission confirmation can establish the latter two. Until those receipts exist, describe the product as a release candidate rather than launched or submitted.
+Local success, a prepared Sites version, public deployment, and contest submission are different states. `RELEASE_RECEIPT.md` establishes the public launch. A saved contest-submission confirmation is still required before describing POPP1NS as submitted.
