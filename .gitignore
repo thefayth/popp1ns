@@ -49,3 +49,6 @@ next-env.d.ts
 
 # POPP1NS private normalization output. Public projection lives in public/data/.
 /local/private-atlas.json
+
+# Local-only media generation learning log. It may contain provider job IDs.
+/heygen-video-log.jsonl
