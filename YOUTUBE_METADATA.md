@@ -25,9 +25,12 @@ Built with Codex, React, TypeScript, React Three Fiber, Three.js, Cloudflare-com
 ## Upload settings
 
 - Visibility: Public
+- Public video: https://youtu.be/m0WohjC_HWM
 - Audience: No, it is not made for kids
 - Category: Science & Technology
 - Language: English (United States)
 - Captions: burned into the master; optional sidecar is `release-artifacts/video/popp1ns-build-week-editorial.srt`
 - Thumbnail: `public/og.png`
-- Video: `release-artifacts/video/popp1ns-build-week-editorial-captioned.mp4`
+- Video: `release-artifacts/video/popp1ns-build-week-poppins-inspired-captioned.mp4`
+- Spoken brand pronunciation: `POPP1NS` is pronounced **“Poppins.”**
+- Narration direction: original polished British magical-archive guide; warm, precise, brisk, and non-imitative

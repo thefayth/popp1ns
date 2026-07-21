@@ -28,15 +28,21 @@ The full slide copy and sequence are preserved in `BUILD_WEEK_VIDEO_SHOT_LIST.md
 - Corrected Video Agent attempt: [review the second failed session](https://app.heygen.com/video-agent/a7f248736cf444299f22b8b5799fdb1c)
 - Direct-render fallback: [open the completed 720p editorial video](https://app.heygen.com/videos/f9d02a71cbcf457f9a504b299e571f0d)
 - Provider source: `release-artifacts/video/popp1ns-build-week-editorial-source.mp4` (87.640 seconds)
-- Captioned contest master: `release-artifacts/video/popp1ns-build-week-editorial-captioned.mp4`
+- Preserved first captioned master: `release-artifacts/video/popp1ns-build-week-editorial-captioned.mp4`
+- Corrected public contest master: `release-artifacts/video/popp1ns-build-week-poppins-inspired-captioned.mp4`
 - Caption sidecar: `release-artifacts/video/popp1ns-build-week-editorial.srt`
 - Completed duration: 91.000 seconds
 - Dimensions and encoding: 1280 × 720, H.264 video, AAC stereo audio, 25 fps
-- Captioned master bytes: 16,969,931
-- Captioned master SHA-256: `ffe8653204195e98ef6a925eea0634d73e450c4a59f79470cf9e6ae57fea09f8`
+- Corrected master bytes: 17,093,010
+- Corrected master SHA-256: `a4b4f03e994938195b15618e9e2779c327574fb2ae1dc0922e83c518cea9983d`
 - Caption sidecar SHA-256: `064b5d88cbfa34b7dab3aa7b1a5474d7c465f9c22a169c17d9244bb123f82171`
 - Captions: burned into the contest master; product and founder names were human-corrected after local speech-timing extraction
+- Spoken pronunciation: every written `POPP1NS` cue is explicitly rendered as **“Poppins.”**
+- Narration voice: `en-GB-SoniaNeural`, directed as an original polished British magical-archive guide rather than an actor or character imitation
+- Voice timing/provenance receipt: `release-artifacts/video/poppins-inspired-voice-v2/voice-render-manifest.json`
+- Public video: [https://youtu.be/m0WohjC_HWM](https://youtu.be/m0WohjC_HWM)
+- YouTube checks: complete; no copyright issues found at publication
 - Closing card: the exact hashed `public/og.png` release asset, held long enough to bring the master inside the 90–120 second contest window
-- Current status: captioned 91-second contest master complete and visually checked
+- Current status: corrected captioned 91-second master is public and embedded in the Devpost preview
 
 The narration truthfully states that the deployed guide is deterministic and that the source-complete GPT enhancement is inactive until a server secret can be injected safely. The chosen presenter is an editorial guide, not Faith. This direct-render fallback is a narrated companion; the live 3D atlas remains the authoritative product demo.

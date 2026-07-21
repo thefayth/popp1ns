@@ -76,6 +76,7 @@ This file is the release gate. Do not describe POPP1NS as launched or submitted 
 - [x] 1200×630 contest card is exported and visually checked.
 - [x] 91-second editorial demo follows the approved claims and shows the verified product story.
 - [x] Burned captions are added and Faith Cheltenham, POPP1NS, Prince of Pricing, Banking, Movement Memory, The Children's Internet, Codex, and GPT are spelled correctly.
+- [x] The spoken `POPP1NS` brand is pronounced “Poppins” in every narration cue; the corrected public master is embedded on Devpost.
 - [x] The completed narration demonstrates the deterministic fallback as the production baseline.
 - [x] Product description fits the contest form and links to the exact public release.
 - [x] Public Sites smoke test passes in a logged-out browser.
