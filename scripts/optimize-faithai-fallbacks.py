@@ -17,6 +17,7 @@ ASSETS = {
 # Remove the FaithAI participant shell while retaining the complete spatial scene.
 # The full 1920x1080 originals remain preserved in the source tag.
 SCENE_CROP = (355, 150, 1920, 1036)
+TARGET_SIZE = (1600, 900)
 
 
 def main() -> None:
@@ -30,8 +31,8 @@ def main() -> None:
         source_path = args.source / source_name
         output_path = args.destination / output_name
         with Image.open(source_path) as image:
-            rgb = image.convert("RGB").crop(SCENE_CROP)
-            rgb.save(output_path, "WEBP", quality=82, method=6)
+            rgb = image.convert("RGB").crop(SCENE_CROP).resize(TARGET_SIZE, Image.Resampling.LANCZOS)
+            rgb.save(output_path, "WEBP", quality=88, method=6)
             print(f"{source_name}: {rgb.width}x{rgb.height} -> {output_path.name}")
 
 

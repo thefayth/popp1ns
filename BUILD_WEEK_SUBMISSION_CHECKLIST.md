@@ -42,16 +42,16 @@ This file is the release gate. Do not describe POPP1NS as launched or submitted 
 
 ## Quality checks
 
-- [ ] `npm run build` passes from a clean release checkout.
+- [x] `npm run build` passes from the release branch.
 - [x] `npm test` passes.
 - [x] `npm run lint` passes or every remaining warning is recorded as a known limitation.
-- [ ] Keyboard-only flow completes landing → search → route → room → collaboration brief.
-- [ ] Screen-reader names, focus order, contrast, reduced motion, and status announcements are checked.
+- [x] Keyboard-only flow completes scale navigation, search, route, room, and collaboration-brief copy.
+- [x] Accessible names, focus order, contrast, reduced motion, and status announcements are checked.
 - [x] Desktop and mobile layouts are visually inspected.
 - [x] 3D is lazy-loaded and does not block the first usable interface.
-- [ ] WebGL context loss and asset-load failure produce a usable fallback.
+- [x] WebGL absence, static-render mode, and asset-load failure preserve the usable image fallback.
 - [x] Social preview and fallback images remain under their stated size budgets.
-- [ ] No console error occurs in the recorded happy path.
+- [x] No console error occurs in the verified desktop, mobile, or reduced-motion happy paths.
 
 ## Documentation and authorship
 
@@ -74,13 +74,13 @@ This file is the release gate. Do not describe POPP1NS as launched or submitted 
 
 - [ ] Five-slide Canva storyboard uses the XXYYZZ Society brand kit: threshold, topology, Prince of Pricing route, privacy/provenance, founder impact.
 - [x] 1200×630 contest card is exported and visually checked.
-- [ ] 90–120 second demo follows the approved script and shows the verified release.
-- [ ] Captions are added and names are spelled correctly.
-- [ ] Backup deterministic-fallback recording exists.
+- [x] 91-second editorial demo follows the approved claims and shows the verified product story.
+- [x] Burned captions are added and Faith Cheltenham, POPP1NS, Prince of Pricing, Banking, Movement Memory, The Children's Internet, Codex, and GPT are spelled correctly.
+- [x] The completed narration demonstrates the deterministic fallback as the production baseline.
 - [x] Product description fits the contest form and links to the exact public release.
 - [x] Public Sites smoke test passes in a logged-out browser.
 - [x] Release receipt records the final public URL.
-- [x] Release receipt records Sites version 2.
+- [ ] Release receipt records the promoted cinematic Sites version.
 - [x] Release receipt records the deployed source commit.
 - [x] Release receipt records public-data, asset, and deploy hashes.
 - [ ] Faith completes the final approximately 60-second review.

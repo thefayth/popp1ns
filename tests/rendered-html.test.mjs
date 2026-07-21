@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { register } from "node:module";
 import test from "node:test";
@@ -56,6 +57,21 @@ test("ships FaithAI Earth, galaxy, and rooms assets", async () => {
   for (const path of required) {
     const bytes = await readFile(new URL(path, root));
     assert.ok(bytes.byteLength > 32, `${path} should not be empty`);
+  }
+});
+
+test("preserves the exact FaithAI GLBs and public projection", async () => {
+  const expected = new Map([
+    ["public/assets/3d/gravity-well.glb", "b10bbb1396d0ffcbe71774758c0dbb90400afb7d31c6c8ca011804b983906682"],
+    ["public/assets/3d/memory-terrain.glb", "c4bd04735e672b6020c195d0301e9f3065eeba883d34feb51a3dba46a27cf0ae"],
+    ["public/assets/3d/mission-rooms.glb", "fd22562fd57eac7e372db2400b9a83bee559f7a642d549ad803c44eb6a705953"],
+    ["public/data/atlas-public.json", "2edfac7d8c4f3a81938ae6686c358541337a6ab297a51ea3875707131e920262"],
+    ["public/data/public-receipt.json", "8ccf5a2b56fc4086b9c001097b4194b65975eb625a05ac8d93ccd815e2ff7408"],
+  ]);
+
+  for (const [path, digest] of expected) {
+    const bytes = await readFile(new URL(path, root));
+    assert.equal(createHash("sha256").update(bytes).digest("hex"), digest, path);
   }
 });
 
